@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Newsletter sign-up form with success message</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background: hsl(234, 29%, 20%);
+    }
+
+    .card {
+      display: flex;
+      background: #fff;
+      border-radius: 15px;
+      overflow: hidden;
+      max-width: 850px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    }
+
+    .card-text {
+      flex: 1;
+      padding: 40px;
+    }
+
+    .card-text h1 {
+      font-size: 32px;
+      margin-bottom: 20px;
+      color: hsl(234, 29%, 20%);
+    }
+
+    .card-text p {
+      margin-bottom: 15px;
+      color: hsl(235, 18%, 26%);
+      line-height: 1.5;
+    }
+
+    .card-text ul {
+      margin-bottom: 20px;
+      list-style: none;
+    }
+
+    .card-text ul li {
+      margin-bottom: 10px;
+      padding-left: 25px;
+      position: relative;
+    }
+
+    .card-text ul li::before {
+      content: "✔";
+      color: hsl(4, 100%, 67%);
+      font-weight: bold;
+      position: absolute;
+      left: 0;
+    }
+
+    .card-text input {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      margin-bottom: 15px;
+      font-size: 16px;
+    }
+
+    .card-text button {
+      width: 100%;
+      padding: 12px;
+      background: hsl(234, 29%, 20%);
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .card-text button:hover {
+      background: hsl(4, 100%, 67%);
+    }
+
+    .card-img {
+      flex: 1;
+    }
+
+    .card-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    @media (max-width: 768px) {
+      .card {
+        flex-direction: column-reverse;
+      }
+    }
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+  <body>
+  <div class="card">
+    <div class="card-text">
+      <h1>Stay updated!</h1>
+      <p>Join 60,000+ product managers receiving monthly updates on:</p>
+      <ul>
+        <li>Product discovery and building</li>
+        <li>Measuring to ensure updates</li>
+        <li>And much more!</li>
+      </ul>
+
+      <input type="email" placeholder="Enter your email" required>
+      <button>Subscribe to newsletter</button>
+    </div>
+
+    <div class="card-img">
+      <img src="./assets/images/illustration-sign-up-tablet.svg" alt="Illustration">
+    </div>
+  </div>
+
+  <!-- Sign-up form star--->
+
+  <!-- Sign-up form end -->
+
+  <!-- Success message start -->
+
+  <!-- Success message end -->
+  
+  <div class="attribution">
+    <!-- Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>. -->
+  </div>
+</body>
+</html>
